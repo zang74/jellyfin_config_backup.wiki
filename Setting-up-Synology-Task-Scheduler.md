@@ -1,5 +1,5 @@
 ## Open up DSM's web UI and find Control Panel
-Control Panel is by default on the left-hand side of the desktop
+Control Panel is by default on the left-hand side of the desktop. If you don't know how to access Synology DSM via a web browser, [here are instructions](https://kb.synology.com/en-au/DSM/tutorial/Unable_to_Locate_NAS).
 
 <img width="178" alt="jfcb step1" src="https://user-images.githubusercontent.com/5435684/176910185-c1b25ad7-0721-42fd-8a71-e2a93b331dc8.png">
 
@@ -36,7 +36,7 @@ Under the **Schedule** tab, set "**Run on the following days**" to what works be
 
 ***
 
-…And the **Time**. While it's strongly recommended not to repeatedly back up the metadata directory, if you do so it's in your best interests to set the scheduled time to when your Jellyfin server isn't likely to be used. Backing up metadata is both processor and time intensive, and may cause playback issues. Any time between 1:00am and 5:00am will make an excellent choice for those who prefer to sleep at night.
+…And the **Time**. While it's strongly recommended not to repeatedly back up the metadata directory, if you do so it's in your best interests to set the scheduled time to when your Jellyfin server isn't likely to be used. Backing up metadata is both processor and time intensive, and may cause playback issues while it's being performed. Any time between 1:00am and 5:00am will make an excellent choice for those who prefer to sleep at night.
 
 <img width="500" alt="jfcb step7" src="https://user-images.githubusercontent.com/5435684/176920393-fd8fd233-ea4f-4c75-a969-4711c87881f5.png">
 
