@@ -36,7 +36,9 @@ Under the **Schedule** tab, set "**Run on the following days**" to what works be
 
 ***
 
-…And the **Time**. While it's strongly recommended not to repeatedly back up the metadata directory, if you do so it's in your best interests to set the scheduled time to when your Jellyfin server isn't likely to be used. Backing up metadata is both processor and time intensive, and may cause playback issues while it's being performed. Any time between 1:00am and 5:00am will make an excellent choice for those who prefer to sleep at night. NOTE: "**Every day**" under "**Frequency**" is a little confusing. It really should read "Every Selected Day", as it will only run on the days selected under "**Run on the following days**". 
+…And the **Time**. While it's strongly recommended not to repeatedly back up the metadata directory, if you do so it's in your best interests to set the scheduled time to when your Jellyfin server isn't likely to be used. Backing up metadata is both processor and time intensive, and may cause playback issues while it's being performed. Any time between 1:00am and 5:00am will make an excellent choice for those who prefer to sleep at night. 
+
+NOTE: "**Every day**" under "**Frequency**" is a little confusing. It really should read "Every Selected Day", as it will only run on the days selected under "**Run on the following days**". 
 
 <img width="500" alt="jfcb step7" src="https://user-images.githubusercontent.com/5435684/176920393-fd8fd233-ea4f-4c75-a969-4711c87881f5.png">
 
