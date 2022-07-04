@@ -53,7 +53,7 @@ At the very least, you need to input the script location followed by the config 
 `/path/to/jellyfin_config_backup.py -p '/path/to/jellyfin/config' -d '/path/to/backup/destination'`
 
 If you've installed via the one-line WGET command and already use the recommended config location (`'/volume1/docker/jellyfin/config'`), all you need to include is the destination path and the script needs only be invoked as the following:
-`/volume1/.scripts/jellyfin_config_backup.py -d '/path/to/backup/destination'`
+`~/scripts/jellyfin_config_backup.py -d '/path/to/backup/destination'`
 
 Set the destination path (the `'-d /path/to/backup/destination'` part) to a network share path, an external drive path, or somewhere easily accessible. Any further Jellyfin Config Backup options (`-i`, `-m`, `-k [num]`, etc.) can be added on the same line.
 
