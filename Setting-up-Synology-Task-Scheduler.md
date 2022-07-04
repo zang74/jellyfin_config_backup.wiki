@@ -22,9 +22,9 @@ Click on "**User-defined script**" under "**Scheduled Task**"
 
 ***
 
-Under the **General** tab, give the **Task** a reasonable, identifiable name like "Backup Jellyfin Config", and make sure it runs as **User** "root". And of course, make sure it's **Enabled**.
+Under the **General** tab, give the **Task** a reasonable, identifiable name like "Backup Jellyfin Config", and make sure it runs as your **User** (replace "user" with your DSM username). And of course, make sure it's **Enabled**.
 
-<img width="500" alt="jfcb step5" src="https://user-images.githubusercontent.com/5435684/176910272-a46c10dd-63cc-467e-869d-adf058369ca5.png">
+<img width="500" alt="jfcb step5" src="https://user-images.githubusercontent.com/5435684/177068234-dffd5fec-952e-41a4-ace7-42f1d9b8f978.png">
 
 
 ***
@@ -69,7 +69,7 @@ If you wish to run another action or script immediately after Jellyfin Config Ba
 
 Simply return back to the **Task Scheduler** Control Panel, make sure your new task is highlighted and click "**Run**" from the top buttons.
 
-<img width="500" alt="jfcb step10" src="https://user-images.githubusercontent.com/5435684/176924987-8f0e221f-7b0d-4588-911c-078e1fe7d1fb.png">
+<img width="500" alt="jfcb step10" src="https://user-images.githubusercontent.com/5435684/177068268-1a74e646-79c9-4047-8925-6a9865c85aeb.png">
 
 ### NOTE:
 
