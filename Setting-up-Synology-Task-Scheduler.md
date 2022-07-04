@@ -22,7 +22,7 @@ Click on "**User-defined script**" under "**Scheduled Task**"
 
 ***
 
-Under the **General** tab, give the **Task** a reasonable, identifiable name like "Backup Jellyfin Config", and make sure it runs as your **User** (replace "user" with your DSM username). And of course, make sure it's **Enabled**.
+Under the **General** tab, give the **Task** a reasonable, identifiable name like "Backup Jellyfin Config", and make sure it runs as your **User** (replace "user" with your selected DSM username). And of course, make sure it's **Enabled**.
 
 <img width="500" alt="jfcb step5" src="https://user-images.githubusercontent.com/5435684/177068234-dffd5fec-952e-41a4-ace7-42f1d9b8f978.png">
 
